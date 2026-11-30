@@ -3,6 +3,82 @@
 
 POSTS = [
 {
+ "slug": "pvc-vloer-dieptereinigen",
+ "title": "PVC-vloer dieptereinigen: zo wordt hij weer schoon zonder schade",
+ "seo_title": "PVC-vloer dieptereinigen zonder schade | JSTN",
+ "desc": "Je pvc-vloer blijft grauw of plakkerig, ook na het dweilen? Zo reinig je hem grondig met het juiste middel en de juiste pad, en dit moet je vermijden.",
+ "date": "2026-11-30", "modified": "2026-11-30", "date_nl": "30 november 2026",
+ "cat": "Vloerreiniging", "icon": "floor",
+ "note": "Dit artikel is met AI-ondersteuning geschreven.",
+ "faq": [
+   ("Mag je een pvc-vloer met groene zeep of allesreiniger dweilen?",
+    "Liever niet. Zeep en veel allesreinigers laten een dun laagje achter waar nieuw vuil aan blijft plakken, waardoor de vloer na verloop van tijd grauw en stroef wordt. Gebruik een pH-neutraal middel dat geschikt is voor pvc, in de dosering die op de verpakking staat, en kijk ook naar het onderhoudsadvies van de fabrikant van je vloer."),
+   ("Kan ik een stoomreiniger gebruiken op pvc?",
+    "Dat wordt meestal afgeraden. Hitte en vocht samen kunnen de toplaag en vooral de naden van een klik-pvc-vloer aantasten. Veel fabrikanten noemen stoom daarom als iets om te vermijden. Een mop met lauw water en een neutraal middel is veiliger."),
+   ("Hoe vaak moet een pvc-vloer dieptegereinigd worden?",
+    "In een woning is dat meestal niet vaak nodig als het dagelijkse onderhoud goed is: stofzuigen of stofwissen en af en toe nat afnemen met een neutraal middel. Een grondige beurt is zinvol als de vloer grauw blijft, plakkerig aanvoelt of loopstraten laat zien. In drukke ruimtes zoals scholen, praktijken en winkels is periodiek machinaal reinigen gebruikelijk."),
+   ("Krijg je krassen uit een pvc-vloer met dieptereiniging?",
+    "Nee. Dieptereiniging haalt vuil en middelresten weg, maar herstelt geen krassen of slijtage in de toplaag. Lichte gebruikssporen worden wel minder zichtbaar als het vuil eruit is. Bij een sterk versleten toplaag kan een nieuwe beschermlaag uitkomst bieden; laat dat eerst beoordelen."),
+ ],
+ "html": """
+<p class="lead">Een pvc-vloer die grauw, dof of plakkerig blijft, heeft meestal last van een laagje vuil en oude middelresten, niet van slijtage. Die laag krijg je weg met een pH-neutraal of mild reinigingsmiddel dat geschikt is voor pvc, een zachte pad of borstel en, vooral, door het vuile water direct op te nemen en daarna na te spoelen met schoon water. Vermijd schuurmiddelen, harde pads, oplosmiddelen, stoom en grote plassen water. Dan wordt de vloer weer schoon zonder dat de toplaag beschadigt.</p>
+
+<h2>Waarom een pvc-vloer grauw wordt</h2>
+<p>Pvc heeft een slijtlaag met daarop vaak een dunne beschermende toplaag. Die is glad, maar niet volledig: vuil hecht zich in de fijne structuur, zeker bij vloeren met een houtnerf- of steenreliëf. Daar komt bij dat veel mensen dweilen met zeep, allesreiniger of te veel middel. Wat niet wordt opgenomen, droogt op en vormt een film waar nieuw vuil aan blijft plakken. Hoe trouwer je zo dweilt, hoe sneller die laag groeit.</p>
+<p>Je herkent het aan:</p>
+<ul>
+<li>een vloer die na het dweilen strepen of een waas laat zien;</li>
+<li>sokken of schoenzolen die een beetje plakken;</li>
+<li>donkere loopstraten bij de deur, voor het aanrecht of in de gang;</li>
+<li>een vloer die er in het tegenlicht vlekkerig uitziet, terwijl hij net schoon is.</li>
+</ul>
+
+<h2>Wat je beter niet doet</h2>
+<p>Pvc is sterk, maar de toplaag is gevoelig voor een paar dingen. Die schade is niet terug te draaien, dus dit lijstje is minstens zo belangrijk als het stappenplan:</p>
+<ul>
+<li><strong>Schuurmiddelen en schuursponsjes.</strong> Die maken de toplaag dof en ruw, waardoor vuil er juist sneller in gaat zitten.</li>
+<li><strong>Harde of agressieve machinepads.</strong> Donkere strip- en schuurpads zijn bedoeld om lagen weg te halen, niet om pvc te reinigen.</li>
+<li><strong>Oplosmiddelen</strong> zoals aceton, terpentine of wasbenzine, en bleekmiddel of chloor. Die kunnen verkleuring en vlekken geven.</li>
+<li><strong>Stoomreinigers.</strong> Hitte en vocht samen kunnen de toplaag en de naden aantasten.</li>
+<li><strong>Veel water</strong>, vooral bij klik-pvc. Water dat in de naden en onder de plinten trekt, kan de vloer laten opzetten of loslaten.</li>
+<li><strong>Matten met een rubberen onderkant.</strong> Die kunnen geel- of bruinverkleuring geven. Kies een mat die geschikt is voor vinylvloeren.</li>
+</ul>
+<p>Kijk bij twijfel altijd naar het onderhoudsadvies van de fabrikant. Er zijn veel soorten pvc, en wat bij de ene vloer mag, raadt een andere fabrikant af.</p>
+
+<h2>Zo reinig je een pvc-vloer zelf grondig</h2>
+<p>Voor een woonkamer of keuken kun je dit prima zelf. Reken op een halve dag voor een gemiddelde benedenverdieping.</p>
+<ol>
+<li><strong>Maak de vloer zo leeg mogelijk.</strong> Zet stoelen op tafel en schuif losse meubels opzij. Til zware meubels op in plaats van ze te slepen.</li>
+<li><strong>Stofzuig of stofwis grondig.</strong> Zand en gruis werken als schuurpapier zodra je met een natte mop of borstel over de vloer gaat.</li>
+<li><strong>Breng het reinigingsmiddel aan.</strong> Gebruik een middel dat geschikt is voor pvc, in de dosering die op de verpakking staat. Werk per vak van een paar vierkante meter, zodat het middel niet opdroogt.</li>
+<li><strong>Laat het even inwerken en schrob zacht.</strong> Gebruik een zachte schrobber, een vlakmop met microvezel of een lichte, niet-schurende pad. In reliëfvloeren helpt een zachte borstel om het vuil uit de structuur te halen.</li>
+<li><strong>Neem het vuile water direct op.</strong> Dit is de stap die het verschil maakt. Gebruik een goed uitgewrongen mop, een waterzuiger of een vloertrekker. Vuil water dat opdroogt, legt het vuil gewoon terug.</li>
+<li><strong>Spoel na met schoon water.</strong> Neem de vloer nog een keer af met alleen lauw, schoon water en een schone mop, zodat er geen middel achterblijft.</li>
+<li><strong>Laat drogen en kijk in het tegenlicht.</strong> Zie je nog vlekken of strepen, herhaal dan stap 3 tot en met 6 op die plekken.</li>
+</ol>
+<p>Hardnekkige schoenstrepen haal je vaak weg met een zachte witte pad of een melaminespons, licht en zonder druk. Test zoiets altijd eerst op een plek die niet opvalt, bijvoorbeeld onder de bank.</p>
+
+<h2>Machinaal dieptereinigen</h2>
+<p>Bij grotere oppervlakken, zoals een kantoor, praktijk, klaslokaal of winkel, is machinaal reinigen sneller en gelijkmatiger. Een schrob-zuigmachine schrobt met een zachte pad of borstel en zuigt het water direct weer op, zodat er weinig vocht op de vloer blijft staan. Dat is voor pvc juist gunstig. Het verschil met dweilen lees je in ons artikel <a href="/post/schrobmachine-of-dweilen-verschil/">schrobmachine of dweilen</a>.</p>
+<p>Belangrijk is de keuze van pad en middel. Een te harde pad of een te sterk middel kan de toplaag dof maken. Laat je het uitvoeren, vraag dan welke pad en welk middel er gebruikt worden, en of er eerst een proefvlak wordt gedaan.</p>
+
+<h2>Na het reinigen: zo blijft hij langer schoon</h2>
+<ul>
+<li>Leg een goede schoonloopmat bij de voordeur. Het meeste vuil komt van buiten.</li>
+<li>Stofzuig of stofwis vaker, dweil minder vaak en met weinig middel.</li>
+<li>Gebruik vilten glijders onder stoelen en tafelpoten, en een geschikte mat onder bureaustoelen.</li>
+<li>Veeg gemorst vocht direct op, zeker bij klik-pvc.</li>
+</ul>
+<p>Voor scholen en bedrijfspanden hangt het juiste ritme af van hoe druk de vloer is. Meer daarover lees je in <a href="/post/hoe-vaak-school-of-kantoorvloer-laten-reinigen/">hoe vaak je een school- of kantoorvloer moet laten reinigen</a>.</p>
+
+<h2>Zelf doen of laten doen?</h2>
+<p>Gaat het om een woonkamer of keuken en heb je een middag de tijd, dan kom je met de stappen hierboven een heel eind. Uitbesteden ligt meer voor de hand bij grote oppervlakken, bij een vloer die al jaren met zeep is gedweild en echt een dikke laag heeft, of bij een ruimte die snel weer in gebruik moet, zoals een praktijk of school.</p>
+
+<h2>Hulp bij het reinigen van je pvc-vloer</h2>
+<p>JSTN Multidiensten verzorgt <a href="/vloerreiniging-groningen/">vloerreiniging</a> voor particulieren, scholen, kantoren en zorglocaties in Groningen, Friesland en Drenthe, ook van pvc-vloeren. We zijn flexibel inplanbaar, ook buiten kantoortijd of in schoolvakanties, en je krijgt binnen 12 uur een reactie. Wil je weten wat er voor jouw vloer mogelijk is? Neem gerust <a href="/contact/">contact</a> op.</p>
+""",
+},
+{
  "slug": "kamer-verpleeghuis-leegmaken-na-overlijden",
  "title": "Kamer in het verpleeghuis leegmaken na overlijden: wat familie moet weten",
  "seo_title": "Kamer verpleeghuis leegmaken na overlijden | JSTN",
