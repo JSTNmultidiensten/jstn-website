@@ -3,6 +3,74 @@
 
 POSTS = [
 {
+ "slug": "wat-gebeurt-er-met-de-spullen-bij-een-ontruiming",
+ "title": "Wat gebeurt er met de spullen bij een ontruiming? Kringloop, verkoop, recycling en afval",
+ "seo_title": "Wat gebeurt er met spullen bij een ontruiming? | JSTN",
+ "desc": "Kringloop, verkoop, recycling of afval: zo wordt de inboedel bij een woningontruiming gesorteerd, en wat je vooraf zelf apart legt of regelt.",
+ "date": "2026-12-01", "modified": "2026-12-01", "date_nl": "1 december 2026",
+ "cat": "Ontruimen", "icon": "box",
+ "note": "Dit artikel is met AI-ondersteuning geschreven.",
+ "faq": [
+   ("Gaat alles bij een woningontruiming naar het afval?",
+    "Nee. Bij een zorgvuldige ontruiming wordt de inboedel eerst gesorteerd. Bruikbare meubels, huisraad en kleding kunnen naar de kringloop of worden verkocht, apparaten en metaal gaan naar de recycling, en alleen wat echt niet meer bruikbaar is, wordt als afval afgevoerd. Wat waar terechtkomt, hangt af van de staat van de spullen."),
+   ("Kan ik spullen die ik wil houden of verdelen er vooraf uithalen?",
+    "Ja, en dat is ook verstandig. Haal persoonlijke papieren, foto's, sieraden, sleutels en spullen met emotionele waarde er zelf uit voordat de ontruiming begint, of spreek duidelijk af welke ruimte of kast niet geleegd mag worden. Laat familie vooraf weten tot wanneer ze iets kunnen uitkiezen."),
+   ("Waar laat ik oude elektrische apparaten?",
+    "Volgens de Rijksoverheid kun je apparaten inleveren bij de milieustraat of het afvalbrengstation van je gemeente. Koop je een nieuw, vergelijkbaar apparaat, dan moet de winkel het oude gratis innemen. Grote winkels nemen ook kleine apparaten tot 25 centimeter in zonder dat je iets koopt. Bij een ontruiming door een bedrijf worden apparaten meestal apart gehouden en naar de recycling gebracht."),
+   ("Neemt de kringloop alles aan?",
+    "Nee. Kringloopwinkels kijken naar wat ze kunnen verkopen. Kapotte, vieze of sterk verouderde spullen worden vaak geweigerd, net als artikelen waar weinig vraag naar is. Bel bij twijfel van tevoren, zeker bij grote meubels."),
+ ],
+ "html": """
+<p class="lead">Bij een goede woningontruiming gaat niet alles in een container. De inboedel wordt eerst gesorteerd: wat nog bruikbaar is, gaat naar de kringloop of wordt verkocht, apparaten, metaal en ander materiaal gaan naar de recycling, en alleen wat echt op is, wordt als afval afgevoerd. Wat je zelf wilt houden of verdelen, haal je er vooraf uit. Hieronder lees je hoe dat sorteren in de praktijk gaat en wat je zelf kunt doen.</p>
+
+<h2>Stap 1: wat de familie of bewoner zelf houdt</h2>
+<p>Voordat er iets de deur uit gaat, is het belangrijk dat duidelijk is wat er niet weg mag. Dat klinkt vanzelfsprekend, maar juist hier gaat het het vaakst mis, bijvoorbeeld als meerdere familieleden betrokken zijn of als de ontruiming snel moet.</p>
+<ul>
+<li><strong>Persoonlijke papieren en administratie:</strong> bankpost, verzekeringen, pensioenpapieren, testament, belastingstukken.</li>
+<li><strong>Foto's, brieven en dagboeken.</strong> Die zijn vaak verspreid over de hele woning: in laden, op zolder, achter in kasten.</li>
+<li><strong>Sieraden, sleutels, geld en waardevolle spullen.</strong></li>
+<li><strong>Spullen met emotionele waarde</strong> die iemand uit de familie graag wil hebben.</li>
+</ul>
+<p>Leg deze spullen bij elkaar in één ruimte of neem ze mee, en spreek af tot wanneer familie nog iets mag uitkiezen. Laat je de ontruiming doen, geef dan door welke kast of kamer niet geleegd moet worden. Komen we tijdens het werk toch nog papieren of foto's tegen, dan horen die apart gelegd te worden in plaats van weggegooid. Bij een ontruiming na een overlijden komt hier vaak meer bij kijken; daarover gaat ons <a href="/post/woning-ontruimen-na-overlijden-stappenplan/">stappenplan voor nabestaanden</a>.</p>
+
+<h2>Stap 2: wat een tweede leven kan krijgen</h2>
+<p>Een groot deel van een gemiddelde inboedel is nog prima bruikbaar. Denk aan meubels in goede staat, servies, keukengerei, boeken, lampen, gereedschap, tuinspullen en schone kleding en linnengoed. Daar zijn grofweg drie routes voor:</p>
+<ul>
+<li><strong>Kringloopwinkel.</strong> De meest gebruikte route. Houd er rekening mee dat een kringloop niet alles aanneemt: ze kijken naar wat ze kunnen verkopen. Kapotte of vieze spullen, en soms grote, ouderwetse kasten, worden geweigerd.</li>
+<li><strong>Verkoop.</strong> Voor spullen met wat meer waarde, zoals design- of antieke meubels, goed werkend gereedschap of verzamelingen, kan verkoop interessant zijn. Wil je dat zelf doen via een online marktplaats, plan dan voldoende tijd: verkopen en ophalen loopt vaak over weken.</li>
+<li><strong>Geven aan familie, buren of een goed doel.</strong> Soms is iemand in de omgeving blij met een wasmachine of een bank. Vraag het vooraf rond.</li>
+</ul>
+<p>Bij een ontruiming door JSTN Multidiensten krijgen bruikbare spullen waar mogelijk een tweede leven, via de kringloop, winkels of verkoop. Wat er precies mee gebeurt, hangt af van de staat en van wat er is afgesproken.</p>
+
+<h2>Stap 3: recycling van apparaten en materialen</h2>
+<p>Wat niet meer te gebruiken is, is vaak nog wel te recyclen. Dat geldt vooral voor:</p>
+<ul>
+<li><strong>Elektrische apparaten,</strong> groot en klein: koelkasten, wasmachines, tv's, computers, föhns, lampen. Alles met een stekker of batterij hoort niet bij het restafval.</li>
+<li><strong>Metaal,</strong> zoals oude fietsen, rekken en pannen.</li>
+<li><strong>Hout, papier en karton, glas en textiel.</strong></li>
+</ul>
+<p>Volgens de Rijksoverheid kun je oude apparaten kwijt bij de milieustraat van je gemeente. Koop je een nieuw, vergelijkbaar apparaat, dan moet de winkel het oude kosteloos innemen. Grotere winkels nemen daarnaast kleine apparaten tot 25 centimeter in, ook als je niets koopt. De gemeente Groningen noemt ook dat grote elektrische apparaten gratis kunnen worden opgehaald.</p>
+
+<h2>Stap 4: wat overblijft als afval</h2>
+<p>Pas als laatste blijft het echte afval over: kapotte meubels, versleten matrassen, vervuild textiel en restafval. Grofvuil kun je als inwoner zelf naar een afvalbrengstation brengen; de spelregels, openingstijden en eventuele kosten verschillen per gemeente, dus kijk vooraf op de site van jouw gemeente.</p>
+<p>Let apart op <strong>klein chemisch afval</strong>: batterijen, verfpotten, spuitbussen, motorolie, lampen en medicijnen. Dat hoort niet in het restafval. In de gemeente Groningen lever je dit als particulier in bij een afvalbrengstation of de chemokar. Ook asbest en bouw- en sloopafval horen niet bij het gewone afval. Kom je bij het leegruimen van een schuur of zolder iets tegen waarvan je vermoedt dat het asbest bevat, laat het dan liggen en win eerst advies in bij je gemeente.</p>
+
+<h2>Zelf sorteren of laten doen?</h2>
+<p>Gaat het om een kleine woning en heb je tijd, een auto en wat hulp, dan kun je dit prima zelf. Begin dan met het apart leggen van wat blijft, bel een kringloop voor het ophalen van bruikbare meubels en breng de rest in een paar ritten weg.</p>
+<p>Laten doen ligt meer voor de hand als de woning snel leeg moet, bijvoorbeeld omdat de huur afloopt, als er veel spullen zijn, als je ver weg woont of als het emotioneel zwaar is. Hoeveel er te sorteren en af te voeren valt, telt ook mee in wat een ontruiming kost; lees daarover meer in <a href="/post/wat-bepaalt-de-prijs-van-een-woningontruiming/">wat de prijs van een woningontruiming bepaalt</a>. Vraag een bedrijf altijd wat er met de spullen gebeurt. Een eerlijk antwoord daarop zegt veel, zie ook <a href="/post/zo-kies-je-een-bedrijf-voor-woningontruiming-in-groningen/">zo kies je een bedrijf voor woningontruiming</a>.</p>
+
+<h2>Na het leegruimen: opleveren</h2>
+<p>Bij een huurwoning of zorgappartement is een lege woning meestal nog niet klaar. De verhuurder verwacht vaak dat de woning schoon en volgens afspraak wordt opgeleverd. Het scheelt veel regelwerk als ontruimen, schoonmaken en eventueel kleine herstel- of schilderklussen door één partij worden gedaan. Meer daarover op onze pagina <a href="/woning-opleveren-groningen/">huurwoning opleveren</a>.</p>
+
+<h2>Hulp bij het ontruimen</h2>
+<p>JSTN Multidiensten verzorgt <a href="/woningontruiming-groningen/">woningontruimingen</a> in Groningen, Friesland en Drenthe, inclusief sorteren, afvoeren en desgewenst schoon opleveren. Je hebt één aanspreekpunt, we zijn flexibel inplanbaar en je krijgt binnen 12 uur een reactie. Wil je overleggen wat er bij jouw ontruiming mogelijk is? Neem gerust <a href="/contact/">contact</a> op.</p>
+""",
+ "sources": [
+   ("Rijksoverheid: Waar kan ik oude en gebruikte huishoudelijke apparaten inleveren?", "https://www.rijksoverheid.nl/vraag-en-antwoord/afval/waar-kan-ik-oude-en-gebruikte-huishoudelijke-apparaten-inleveren"),
+   ("Gemeente Groningen: Haal alles uit je afval (afval scheiden)", "https://gemeente.groningen.nl/file/haal-alles-uit-je-afval-afval-scheiden"),
+ ],
+},
+{
  "slug": "pvc-vloer-dieptereinigen",
  "title": "PVC-vloer dieptereinigen: zo wordt hij weer schoon zonder schade",
  "seo_title": "PVC-vloer dieptereinigen zonder schade | JSTN",
