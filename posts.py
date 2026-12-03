@@ -3,6 +3,81 @@
 
 POSTS = [
 {
+ "slug": "vloeronderhoud-schoolvakantie-plannen",
+ "title": "Vloeronderhoud in de schoolvakantie: zo plan je het als school",
+ "seo_title": "Vloerreiniging in de schoolvakantie plannen | JSTN",
+ "desc": "Welke vloeren pak je in welke vakantie aan, wanneer leg je het vast en wat regel je vooraf? Een praktische planning voor scholen.",
+ "date": "2026-12-03", "modified": "2026-12-03", "date_nl": "3 december 2026",
+ "cat": "Vloerreiniging", "icon": "floor",
+ "note": "Dit artikel is met AI-ondersteuning geschreven.",
+ "faq": [
+   ("In welke schoolvakantie kun je de vloeren het beste laten reinigen?",
+    "De grote, grondige beurt voor alle lokalen past het best in de zomervakantie, omdat er dan genoeg tijd is voor meubilair verplaatsen, reinigen en drogen. In de kortere vakanties, zoals de herfst-, kerst-, voorjaars- en meivakantie, kun je gericht de drukke zones aanpakken: entree, gangen, aula en kantine."),
+   ("Hoe ver van tevoren moet je vloerreiniging in de zomervakantie vastleggen?",
+    "Zo vroeg mogelijk, bij voorkeur al in het voorjaar. In de zomer willen veel scholen tegelijk onderhoud laten doen en ook schilders en installateurs zijn dan bezig. Wie vroeg plant, kan de volgorde van de werkzaamheden goed afstemmen en heeft meer keus in de week."),
+   ("Moet de vloer als eerste of als laatste aan de beurt in de vakantie?",
+    "Meestal als laatste. Schilderwerk, reparaties en installatiewerk geven stof, verfspatten en loopsporen. Als de vloer daarna wordt gereinigd, begint het schooljaar echt met een schone vloer. Plan wel genoeg tijd tussen de vloerreiniging en de eerste schooldag om de vloer te laten drogen en het meubilair terug te zetten."),
+   ("Wat moet de school zelf regelen voordat de vloerreiniging begint?",
+    "Zorg dat lokalen op de laatste schooldag zijn opgeruimd en dat losse spullen van de vloer zijn. Spreek af wie het meubilair verplaatst, regel toegang tot het gebouw (sleutels, alarm, contactpersoon) en geef door welke ruimtes en vloertypes er zijn. Een plattegrond met de zones maakt de afspraken een stuk duidelijker."),
+ ],
+ "html": """
+<p class="lead">Als school plan je vloeronderhoud het beste rond de vakanties: de grote, grondige beurt voor alle lokalen in de zomervakantie, en in de kortere vakanties alleen de zones die het hardst slijten, zoals de entree, gangen en de aula. Leg de zomerbeurt al in het voorjaar vast, zet de vloer als laatste klus in de vakantie, en regel vooraf wie het meubilair verplaatst en hoe de partij het gebouw in komt. Hieronder lees je hoe je dat concreet aanpakt.</p>
+
+<h2>Waarom de vakantie het juiste moment is</h2>
+<p>Een grondige vloerreiniging vraagt om een lege ruimte. Tafels en stoelen moeten aan de kant, de vloer wordt machinaal gereinigd en moet daarna drogen voordat er weer gelopen wordt. Tijdens lesweken betekent dat lokalen omroosteren, afzetlinten in de gang en haast aan het eind van de dag. In een vakantie heb je die druk niet: het werk kan in één keer, zonder dat leerlingen of collega's er last van hebben.</p>
+<p>Daarnaast zie je in een leeg gebouw beter wat er nodig is. Vuilranden langs plinten, loopstraten in de gang en plakkerige plekken bij de kantine vallen veel meer op als er niets op de vloer staat.</p>
+
+<h2>Welke vakantie voor welk werk</h2>
+<p>Niet elke vakantie is even geschikt voor hetzelfde werk. Een praktische verdeling:</p>
+<ul>
+<li><strong>Zomervakantie:</strong> de complete, grondige beurt voor het hele gebouw, inclusief lokalen. Moet een versleten beschermlaag van de vloer af en opnieuw worden aangebracht, dan is dit ook het moment, omdat zo'n behandeling extra droog- en uithardtijd nodig heeft.</li>
+<li><strong>Herfstvakantie:</strong> de entree en de gangen, zodat de vloer schoon de natte maanden in gaat. Controleer ook of de schoonloopmatten nog goed zijn.</li>
+<li><strong>Kerstvakantie:</strong> een goed moment voor de aula, kantine of gymzaalgang, waar in de weken ervoor vaak extra activiteiten waren.</li>
+<li><strong>Voorjaarsvakantie:</strong> de entree en gangen opnieuw, want na de winter zitten daar zand, strooizout en vocht in de vloer.</li>
+<li><strong>Meivakantie:</strong> ruimte voor wat in de voorjaarsvakantie niet lukte, of een tussenbeurt voor lokalen die intensief gebruikt worden.</li>
+</ul>
+<p>Hoe vaak elke zone aan de beurt moet, hangt af van hoe druk het gebouw is. Daarover schreven we eerder in <a href="/post/hoe-vaak-school-of-kantoorvloer-laten-reinigen/">hoe vaak je een school- of kantoorvloer moet laten reinigen</a>.</p>
+<p>Let op de data: de Rijksoverheid publiceert per schooljaar de vakanties per regio. Groningen, Friesland en Drenthe vallen in regio Noord. Ga voor de planning wel uit van je eigen schoolkalender, want studiedagen en extra vrije dagen verschillen per school en zijn ook bruikbaar voor kleinere klussen.</p>
+
+<h2>Op tijd vastleggen</h2>
+<p>De zomervakantie is voor veel scholen het moment voor al het onderhoud: schilderwerk, reparaties, installaties en de vloeren. Dat merk je aan de beschikbaarheid. Wie pas in juni gaat bellen, heeft minder keus in de week en moet de volgorde van werkzaamheden vaak aanpassen aan wat nog kan.</p>
+<p>Een werkbaar ritme:</p>
+<ol>
+<li><strong>Na de kerstvakantie:</strong> loop het gebouw door en noteer per ruimte wat er nodig is.</li>
+<li><strong>Voorjaar:</strong> vraag een offerte aan en leg de zomerbeurt vast, met een concrete week.</li>
+<li><strong>Kort voor de zomer:</strong> stem de exacte dagen af met andere partijen en met de conciërge of facilitair medewerker.</li>
+<li><strong>Kortere vakanties:</strong> plan die meteen voor het hele schooljaar mee, dan hoef je er niet steeds opnieuw aan te denken.</li>
+</ol>
+
+<h2>De vloer als laatste in de vakantie</h2>
+<p>Komt er in de vakantie ook een schilder, worden er plafondplaten vervangen of wordt er iets aan de installaties gedaan? Plan de vloerreiniging dan na die werkzaamheden. Schuren, boren en schilderen geven stof, verfspatten en loopsporen, en een vloer die net schoon is, ziet er dan zo weer uit als een bouwplaats. Werkt een schilder in de lokalen, dan is het handig als vloerreiniging en <a href="/schilder-groningen/">schilderwerk</a> op elkaar zijn afgestemd, of bij één partij liggen.</p>
+<p>Houd tegelijk genoeg ruimte voor het einde van de vakantie. Na het reinigen moet de vloer drogen en moet het meubilair terug. Ga er niet vanuit dat dat op de vrijdag voor de eerste schooldag nog even gebeurt; een paar dagen marge voorkomt stress als er iets uitloopt.</p>
+
+<h2>Wat je als school vooraf regelt</h2>
+<p>Een groot deel van een soepele vloerreiniging zit in de voorbereiding. Loop deze punten door:</p>
+<ul>
+<li><strong>Overzicht van ruimtes en vloertypes.</strong> Een plattegrond met de zones en per ruimte het type vloer (linoleum, pvc, tegels, gietvloer) maakt de afspraken en de offerte duidelijker.</li>
+<li><strong>Opgeruimde lokalen.</strong> Vraag leerkrachten om op de laatste schooldag losse spullen, kratten en tassen van de vloer te halen.</li>
+<li><strong>Wie verplaatst het meubilair?</strong> Spreek af of dat bij de opdracht hoort of dat de school het zelf doet, en welke kasten blijven staan.</li>
+<li><strong>Toegang tot het gebouw.</strong> Sleutels of pas, het alarm, openingstijden in de vakantie en een contactpersoon die bereikbaar is.</li>
+<li><strong>Water en stroom.</strong> Machines hebben water en stopcontacten nodig. Controleer of die in de vakantie niet zijn afgesloten.</li>
+<li><strong>Afspraken over bijzondere ruimtes.</strong> Denk aan een gymzaal met een sportvloer, een techniekwerkplaats of een ruimte met apparatuur die niet verplaatst mag worden.</li>
+</ul>
+
+<h2>Na de vakantie: de vloer zo lang mogelijk schoon houden</h2>
+<p>Een schone vloer blijft langer goed als het dagelijkse onderhoud klopt. Vervang versleten viltjes onder stoel- en tafelpoten, leg schoonloopmatten bij de ingangen en zorg dat de eigen schoonmaakdienst met het juiste middel en de juiste dosering werkt. Te veel middel laat een laag achter waar vuil aan blijft plakken. Waarom een machinale reiniging iets anders doet dan dagelijks dweilen, lees je in <a href="/post/schrobmachine-of-dweilen-verschil/">schrobmachine of dweilen: wat is het verschil</a>.</p>
+
+<h2>Zelf doen of uitbesteden?</h2>
+<p>Het dagelijkse en wekelijkse werk kan prima door de eigen schoonmaakdienst of conciërge. Voor de grondige beurt van grote oppervlakken heb je professionele machines en kennis van vloertypes en middelen nodig. Met de verkeerde pad of een te agressief middel beschadig je een vloer of een beschermlaag. Daarom besteden veel scholen alleen de periodieke reiniging uit en houden ze het dagelijkse werk in eigen huis.</p>
+
+<h2>Hulp bij vloeronderhoud voor scholen</h2>
+<p>JSTN Multidiensten verzorgt <a href="/vloerreiniging-groningen/">vloerreiniging</a> voor scholen in Groningen, Friesland en Drenthe, als eenmalige grondige beurt of als vast onderhoudsschema rond de vakanties. We zijn flexibel inplanbaar, ook in schoolvakanties, en je hebt één aanspreekpunt. Op onze <a href="/zakelijk/">zakelijke pagina</a> lees je wat we verder voor organisaties doen. Wil je de planning voor volgend schooljaar alvast bespreken? Neem <a href="/contact/">contact</a> op; je krijgt binnen 12 uur een reactie.</p>
+""",
+ "sources": [
+   ("Rijksoverheid: Overzicht schoolvakanties 2026-2027", "https://www.rijksoverheid.nl/onderwerpen/schoolvakanties/overzicht-schoolvakanties-per-schooljaar/overzicht-schoolvakanties-2026-2027"),
+ ],
+},
+{
  "slug": "wat-gebeurt-er-met-de-spullen-bij-een-ontruiming",
  "title": "Wat gebeurt er met de spullen bij een ontruiming? Kringloop, verkoop, recycling en afval",
  "seo_title": "Wat gebeurt er met spullen bij een ontruiming? | JSTN",
