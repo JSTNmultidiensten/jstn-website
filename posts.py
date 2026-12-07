@@ -3,6 +3,76 @@
 
 POSTS = [
 {
+ "slug": "woning-verkoopklaar-maken-ontruimen-schoonmaken-opleveren",
+ "title": "Woning verkoopklaar maken: ontruimen, schoonmaken en opleveren in één keer",
+ "seo_title": "Woning verkoopklaar maken voor makelaars | JSTN",
+ "desc": "Een volle woning in de verkoop? Zo regel je als makelaar ontruimen, schoonmaken en opleveren in één planning, van eerste bezichtiging tot sleuteloverdracht.",
+ "date": "2026-12-07", "modified": "2026-12-07", "date_nl": "7 december 2026",
+ "cat": "Ontruimen", "icon": "box",
+ "note": "Dit artikel is met AI-ondersteuning geschreven.",
+ "faq": [
+   ("Moet een woning helemaal leeg zijn voordat hij in de verkoop gaat?",
+    "Nee. Een woning kan ook bewoond of gemeubileerd in de verkoop. Bij een woning vol oude spullen, bijvoorbeeld na een overlijden of een verhuizing naar een verpleeghuis, helpt het wel om eerst op te ruimen: kopers zien de ruimte beter, de foto's worden rustiger en gebreken komen eerder aan het licht. Wat er bij de overdracht moet zijn weggehaald, staat in de koopovereenkomst."),
+   ("Wanneer kun je de ontruiming het beste plannen?",
+    "Ruim de woning het liefst vóór de fotografie en de eerste bezichtigingen leeg, of in elk geval zo ver op dat de ruimtes goed zichtbaar zijn. Plan een laatste schoonmaakbeurt kort voor de sleuteloverdracht, zodat de woning dan ook echt schoon is en niet weken heeft stilgestaan."),
+   ("Wie geeft opdracht voor de ontruiming als de verkoper niet in de buurt woont?",
+    "De opdracht komt van de eigenaar of, bij een nalatenschap, van de erfgenamen of degene die namens hen optreedt. De makelaar kan wel het contact en de sleutel regelen. Leg vooraf vast wie beslist over spullen die blijven, wie de sleutel heeft en wie de woning na afloop controleert."),
+   ("Wat gebeurt er met bruikbare spullen uit de woning?",
+    "Spullen die de familie niet wil houden maar nog goed zijn, krijgen bij JSTN Multidiensten waar mogelijk een tweede leven via de kringloop, winkels of verkoop. Wat niet meer bruikbaar is, wordt gescheiden afgevoerd. Persoonlijke papieren en spullen die de familie wil bewaren, worden vooraf apart gezet."),
+ ],
+ "html": """
+<p class="lead">Een woning verkoopklaar maken lukt het snelst als ontruimen, schoonmaken en eventueel klein herstelwerk in één planning zitten, bij voorkeur bij één partij. Ruim de woning leeg vóór de fotografie en de eerste bezichtigingen, laat hem daarna grondig schoonmaken, en plan een laatste schoonmaakbeurt vlak voor de sleuteloverdracht. Als makelaar regel je vooral drie dingen goed: wie de opdracht geeft, wat er moet blijven en welke datum leidend is. Hieronder lees je hoe je dat aanpakt.</p>
+
+<h2>Waarom een lege, schone woning beter verkoopt</h2>
+<p>Een woning vol meubels, kasten en dozen laat zich moeilijk beoordelen. Kopers zien niet hoe groot een kamer is, waar het licht valt of in welke staat de vloer en muren zijn. Op foto's oogt zo'n woning onrustig, en bij bezichtigingen gaat de aandacht naar de spullen in plaats van naar de ruimte.</p>
+<p>Een leeggemaakte en schone woning geeft een eerlijk beeld. Dat werkt twee kanten op: de woning komt beter over, en gebreken komen vroeg aan het licht, zodat de verkoper ze kan laten herstellen of in de verkoopinformatie kan vermelden. Dat voorkomt verrassingen bij de bouwkundige keuring of de eindinspectie.</p>
+
+<h2>Wanneer speelt dit vooral?</h2>
+<p>Bij een gewone verhuizing neemt de verkoper zijn spullen zelf mee. Het wordt een aparte klus wanneer de woning vol achterblijft, bijvoorbeeld:</p>
+<ul>
+<li>na een overlijden, als erfgenamen de woning willen verkopen (zie ook ons <a href="/post/woning-ontruimen-na-overlijden-stappenplan/">stappenplan voor het ontruimen na overlijden</a>);</li>
+<li>als een bewoner naar een verpleeghuis of kleinere woning verhuist en veel spullen niet mee kunnen;</li>
+<li>als de verkoper ver weg woont en de woning niet zelf kan leeghalen;</li>
+<li>als zolder, schuur of berging jarenlang als opslag hebben gediend.</li>
+</ul>
+<p>In al die gevallen is de makelaar vaak het eerste aanspreekpunt, terwijl de beslissingen bij de eigenaar of de familie liggen.</p>
+
+<h2>Stappenplan: van volle woning naar sleuteloverdracht</h2>
+<ol>
+<li><strong>Leg vast wie beslist.</strong> De opdracht voor de ontruiming komt van de eigenaar of, bij een nalatenschap, van de erfgenamen of hun vertegenwoordiger. Spreek af wie het aanspreekpunt is en wie de sleutel beheert.</li>
+<li><strong>Laat de familie eerst kiezen.</strong> Geef ruim de tijd om persoonlijke spullen, foto's, papieren en erfstukken op te halen of te markeren. Wat blijft staan voor de koper, zoals gordijnen of een kast die bij de verkoop hoort, moet ook duidelijk gemarkeerd zijn.</li>
+<li><strong>Plan de ontruiming vóór de fotografie.</strong> Een lege woning laat zich beter fotograferen en bezichtigen. Lukt dat niet, maak de woning dan in elk geval zo ver leeg dat de ruimtes goed zichtbaar zijn.</li>
+<li><strong>Grondige schoonmaak na het leeghalen.</strong> Pas als de woning leeg is, zie je het stof achter kasten, de vlekken op de vloer en de vervuiling in keuken en sanitair. Dan is het moment voor een <a href="/schoonmaak-groningen/">grondige schoonmaak of dieptereiniging</a>.</li>
+<li><strong>Klein herstel waar nodig.</strong> Gaten in de muur, vergeelde wanden of een vloer die er dof uitziet. Een frisse laag verf of een <a href="/vloerreiniging-groningen/">vloerreiniging</a> kan veel verschil maken in hoe een woning overkomt.</li>
+<li><strong>Laatste beurt vlak voor de overdracht.</strong> Een woning die weken leegstaat, verzamelt stof, dode insecten in de vensterbank en loopsporen van bezichtigingen. Een korte eindschoonmaak vlak voor de sleuteloverdracht zorgt dat de koper een schone woning krijgt.</li>
+</ol>
+
+<h2>Kijk in de koopovereenkomst</h2>
+<p>Wat de verkoper bij de overdracht precies moet opleveren, staat in de koopovereenkomst. Daarin is meestal afgesproken in welke staat de woning wordt overgedragen en welke zaken achterblijven of worden meeverkocht. Stem de ontruiming daarop af: haal niets weg wat bij de koop hoort, en laat niets achter wat de koper niet heeft gekocht. Bij twijfel over de afspraken is de makelaar of de notaris het juiste aanspreekpunt, niet het ontruimingsbedrijf.</p>
+
+<h2>Wat je als makelaar vooraf doorgeeft</h2>
+<p>Een goede ontruimingsplanning begint met een paar praktische gegevens. Hoe vollediger, hoe beter de inschatting en hoe minder verrassingen op de dag zelf:</p>
+<ul>
+<li>adres, type woning en bereikbaarheid (verdieping, lift, parkeren voor de deur);</li>
+<li>de ruimtes die leeg moeten, inclusief zolder, schuur, berging en tuin;</li>
+<li>wat er moet blijven staan voor de koper of de familie;</li>
+<li>de datum van fotografie, eerste bezichtiging en sleuteloverdracht;</li>
+<li>wie de sleutel heeft en wie het aanspreekpunt is namens de verkoper;</li>
+<li>of er naast leeghalen ook schoonmaak, vloerreiniging of schilderwerk nodig is.</li>
+</ul>
+<p>Welke factoren meetellen in de offerte, lees je in <a href="/post/wat-bepaalt-de-prijs-van-een-woningontruiming/">wat bepaalt de prijs van een woningontruiming</a>. Bij opleveringen is een vaste prijs vaak mogelijk, zodat de verkoper vooraf weet waar hij aan toe is.</p>
+
+<h2>Wat gebeurt er met de spullen?</h2>
+<p>Voor veel families is dit een gevoelig punt. Bruikbare meubels, huisraad en kleding hoeven niet weggegooid te worden: bij ons krijgen ze waar mogelijk een tweede leven via de kringloop, winkels of verkoop. Wat niet meer bruikbaar is, voeren we gescheiden af. Hoe dat in de praktijk werkt, lees je in <a href="/post/wat-gebeurt-er-met-de-spullen-bij-een-ontruiming/">wat er met de spullen bij een ontruiming gebeurt</a>.</p>
+
+<h2>Zelf regelen of uitbesteden?</h2>
+<p>Woont de familie in de buurt, heeft ze tijd en gaat het om een overzichtelijke woning, dan kan ze het leeghalen prima zelf doen, eventueel met een aanhanger en een paar ritten naar de milieustraat. Uitbesteden loont vooral als de verkoper ver weg woont, er een strakke datum is, de woning erg vol is of de familie het emotioneel zwaar vindt. Dan scheelt één partij die ontruimt, schoonmaakt en waar nodig schildert veel afstemming: geen drie planningen naast elkaar, maar één aanspreekpunt en één datum.</p>
+
+<h2>Hulp bij het verkoopklaar maken</h2>
+<p>JSTN Multidiensten verzorgt <a href="/woningontruiming-groningen/">woningontruiming</a>, schoonmaak en <a href="/woning-opleveren-groningen/">woning opleveren</a> in Groningen, Friesland en Drenthe, als losse klus of in één planning. Makelaars en andere zakelijke opdrachtgevers lezen op onze <a href="/zakelijk/">zakelijke pagina</a> hoe we samenwerken, en op de <a href="/portfolio/">portfolio</a> staan voor- en na-foto's van eerdere klussen. Staat er een woning in de verkoop die eerst leeg moet? Neem <a href="/contact/">contact</a> op; je krijgt binnen 12 uur een reactie.</p>
+""",
+},
+{
  "slug": "vloeronderhoud-schoolvakantie-plannen",
  "title": "Vloeronderhoud in de schoolvakantie: zo plan je het als school",
  "seo_title": "Vloerreiniging in de schoolvakantie plannen | JSTN",
