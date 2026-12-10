@@ -3,6 +3,80 @@
 
 POSTS = [
 {
+ "slug": "dieptereiniging-of-gewone-schoonmaak-verschil",
+ "title": "Dieptereiniging of gewone schoonmaak: wat is het verschil?",
+ "seo_title": "Dieptereiniging of gewone schoonmaak? | JSTN",
+ "desc": "Wat doet een dieptereiniging dat een gewone schoonmaakbeurt niet doet? Zo zie je het verschil, wanneer je welke nodig hebt en wat je zelf kunt doen.",
+ "date": "2026-12-10", "modified": "2026-12-10", "date_nl": "10 december 2026",
+ "cat": "Schoonmaak", "icon": "sparkle",
+ "note": "Dit artikel is met AI-ondersteuning geschreven.",
+ "faq": [
+   ("Hoe vaak heb je een dieptereiniging nodig?",
+    "Daar is geen vaste regel voor. In een woning die wekelijks goed wordt schoongemaakt, is een dieptereiniging vooral nuttig op momenten dat het echt telt: bij een verhuizing of oplevering, na een verbouwing, of als bepaalde plekken jarenlang zijn overgeslagen. Bij bedrijfspanden hangt het af van het gebruik; veel organisaties plannen het in een rustige periode, zoals een vakantie."),
+   ("Kan ik een dieptereiniging ook zelf doen?",
+    "Voor een groot deel wel, als je de tijd hebt en het goed plant: van boven naar beneden werken, meubels verschuiven en per ruimte alles afnemen wat je normaal overslaat. Uitbesteden is vooral handig als de woning op een vaste datum schoon moet zijn, als het om veel vervuiling gaat of als je de tijd en middelen niet hebt."),
+   ("Is een dieptereiniging hetzelfde als een eindschoonmaak?",
+    "Ze lijken op elkaar. Een eindschoonmaak bij het verlaten van een woning is in de praktijk vaak een dieptereiniging van een lege woning: alles gaat van boven tot onder schoon, inclusief kasten, keuken en sanitair. Wat de verhuurder precies verwacht, staat in je huurcontract of hoor je bij de voorinspectie."),
+   ("Hoort de vloer ook bij een dieptereiniging?",
+    "De vloer wordt bij een dieptereiniging grondig gedweild en de randen en hoeken worden meegenomen. Is de vloer zelf dof of vervuild tot in de structuur, dan is een aparte vloerreiniging met de juiste machine en middelen voor dat type vloer vaak de betere keuze."),
+ ],
+ "html": """
+<p class="lead">Een gewone schoonmaak houdt een ruimte netjes: stofzuigen, dweilen, oppervlakken afnemen, keuken en sanitair bijhouden. Een dieptereiniging gaat verder en pakt ook alles aan wat bij een gewone beurt wordt overgeslagen, zoals de binnenkant van kasten, plinten, deuren, radiatoren, ventielen en de vervuiling achter en onder meubels. Een gewone schoonmaak doe je regelmatig, een dieptereiniging plan je op momenten dat een ruimte echt van boven tot onder schoon moet.</p>
+
+<h2>Wat valt onder een gewone schoonmaak?</h2>
+<p>Een gewone schoonmaakbeurt is onderhoud. Het doel is dat een woning of werkplek er schoon en verzorgd uitziet en dat vuil zich niet ophoopt. Meestal gaat het om:</p>
+<ul>
+<li>stofzuigen en dweilen van de zichtbare vloer;</li>
+<li>afnemen van werkbladen, tafels en vensterbanken;</li>
+<li>keuken bijhouden: aanrecht, kookplaat aan de buitenkant, spoelbak;</li>
+<li>toilet, wastafel en douche schoonmaken;</li>
+<li>afval legen en spiegels poetsen.</li>
+</ul>
+<p>Dat is prima voor elke week of elke twee weken. Maar er blijven plekken over die bij zo'n ronde niet aan bod komen, simpelweg omdat er geen tijd voor is of omdat je er niet bij kunt zonder meubels te verplaatsen.</p>
+
+<h2>Wat doet een dieptereiniging extra?</h2>
+<p>Bij een dieptereiniging is het uitgangspunt: alles wat je kunt aanraken of waar stof op ligt, gaat schoon. Je werkt van boven naar beneden, zodat vuil dat naar beneden valt aan het eind wordt opgeruimd. Typische onderdelen zijn:</p>
+<ul>
+<li>deuren, deurkozijnen, lichtschakelaars en deurklinken;</li>
+<li>plinten, vensterbanken en de randen langs de vloer;</li>
+<li>radiatoren, ook tussen de lamellen;</li>
+<li>ventilatieventielen en roosters;</li>
+<li>keukenkastjes binnen en buiten, de afzuigkap en het filter;</li>
+<li>tegels en voegen in badkamer en keuken, kalkaanslag op kranen en douchewand;</li>
+<li>achter en onder meubels en apparaten, voor zover die te verplaatsen zijn;</li>
+<li>lampen, plafondhoeken en spinrag.</li>
+</ul>
+<p>Het verschil zit dus niet in andere middelen of een speciaal trucje, maar vooral in grondigheid en tijd. Een dieptereiniging duurt per ruimte vele malen langer dan een gewone beurt, omdat je alles afgaat in plaats van alleen wat in het zicht ligt.</p>
+
+<h2>Wanneer is een dieptereiniging zinvol?</h2>
+<p>Je hebt niet elke maand een dieptereiniging nodig. Het loont vooral op momenten waarop een ruimte opnieuw begint of beoordeeld wordt:</p>
+<ul>
+<li><strong>Bij verhuizen en opleveren.</strong> Een lege woning laat elk stofrandje en elke vetvlek zien. Verhuurders verwachten bij het <a href="/woning-opleveren-groningen/">opleveren van een huurwoning</a> meestal dat keuken, sanitair en kasten echt schoon zijn. Lees ook ons <a href="/post/huurwoning-opleveren-stappenplan/">stappenplan voor het opleveren van een huurwoning</a>.</li>
+<li><strong>Voor een nieuwe bewoner.</strong> Wie een woning betrekt die al een tijd leeg stond of waar iemand jaren heeft gewoond, begint graag met een schone basis.</li>
+<li><strong>Na een verbouwing.</strong> Bouwstof zit overal, ook in kasten en op plekken waar je niet aan denkt.</li>
+<li><strong>Als de gewone schoonmaak het niet meer bijhoudt.</strong> Soms is een ruimte zo vervuild geraakt dat wekelijks schoonmaken geen verschil meer maakt. Na één grondige beurt is het onderhoud daarna weer goed te doen.</li>
+<li><strong>Bij bedrijfspanden in een rustige periode.</strong> Kantoren, scholen en praktijken laten een dieptereiniging vaak doen in een vakantie, zodat het werk niemand stoort.</li>
+</ul>
+
+<h2>Wat kun je zelf doen?</h2>
+<p>Een dieptereiniging is geen werk dat alleen een bedrijf kan doen. Met tijd, een trap, goede doeken en de juiste middelen kom je zelf een heel eind. Een paar tips die het verschil maken:</p>
+<ol>
+<li><strong>Werk per ruimte en van boven naar beneden.</strong> Begin bij plafondhoeken en lampen, eindig met de vloer.</li>
+<li><strong>Maak ruimte vrij.</strong> Schuif meubels weg en haal kasten leeg; daar zit het meeste vergeten stof.</li>
+<li><strong>Kies het middel bij het materiaal.</strong> Ontvetter voor de keuken, een zuur middel tegen kalk, maar niet op natuursteen. In ons artikel over <a href="/post/kalk-op-douchewand-verwijderen-en-voorkomen/">kalk op de douchewand</a> lees je waar je op moet letten.</li>
+<li><strong>Laat middelen inwerken.</strong> Hard schrobben is minder effectief dan een middel even zijn werk laten doen.</li>
+<li><strong>Plan realistisch.</strong> Reken voor een hele woning eerder op meerdere dagen dan op een middag, zeker als je het naast werk doet.</li>
+</ol>
+<p>Uitbesteden is vooral handig als er een harde datum is, zoals een sleuteloverdracht, als het om veel vervuiling gaat, of als je simpelweg de tijd of energie niet hebt. Ook bij een woning die eerst nog leeg moet, scheelt het als ontruimen en schoonmaken bij één partij liggen.</p>
+
+<h2>En de vloer?</h2>
+<p>Bij een dieptereiniging wordt de vloer grondig gedweild, inclusief hoeken en randen. Maar als de vloer zelf dof is, vlekken heeft of als het vuil diep in de structuur of de voegen zit, helpt gewoon dweilen weinig. Dan is een aparte <a href="/vloerreiniging-groningen/">vloerreiniging</a> met een machine en middelen die passen bij het type vloer de betere stap.</p>
+
+<h2>Hulp bij een dieptereiniging</h2>
+<p>JSTN Multidiensten doet <a href="/schoonmaak-groningen/">schoonmaak en dieptereiniging</a> voor particulieren en bedrijven in Groningen, Friesland en Drenthe, ook bij opleveringen en bouwopleveringen. Je hebt één aanspreekpunt, we zijn flexibel inplanbaar en je krijgt binnen 12 uur een reactie. Benieuwd hoe dat eruitziet? In ons <a href="/portfolio/">portfolio</a> staan voor- en nafoto's van eerdere klussen, en via de <a href="/contact/">contactpagina</a> kun je je vraag kwijt.</p>
+"""
+},
+{
  "slug": "woning-verkoopklaar-maken-ontruimen-schoonmaken-opleveren",
  "title": "Woning verkoopklaar maken: ontruimen, schoonmaken en opleveren in één keer",
  "seo_title": "Woning verkoopklaar maken voor makelaars | JSTN",
