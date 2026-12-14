@@ -3,6 +3,83 @@
 
 POSTS = [
 {
+ "slug": "bezemschoon-opleveren-wat-betekent-het",
+ "title": "Bezemschoon opleveren: wat betekent het precies en wat mag een verhuurder vragen?",
+ "seo_title": "Bezemschoon opleveren: wat betekent het? | JSTN",
+ "desc": "Bezemschoon opleveren: wat houdt het in, hoe verschilt het van schoon opleveren en wat mag een verhuurder vragen als je je huurwoning verlaat?",
+ "date": "2026-12-14", "modified": "2026-12-14", "date_nl": "14 december 2026",
+ "cat": "Opleveren", "icon": "key",
+ "note": "Dit artikel is met AI-ondersteuning geschreven.",
+ "sources": [
+   ("Juridisch Loket — Huurwoning opleveren", "https://www.juridischloket.nl/wonen-en-buren/huurwoning/huurwoning-opleveren/"),
+   ("Rijksoverheid — Welke kosten zijn voor de huurder en welke voor de verhuurder?", "https://www.rijksoverheid.nl/onderwerpen/woning-huren/vraag-en-antwoord/welke-kosten-zijn-voor-de-huurder-en-welke-voor-de-verhuurder"),
+ ],
+ "faq": [
+   ("Is bezemschoon een wettelijk begrip?",
+    "Nee. Bezemschoon is een term uit de praktijk die je in huurcontracten en opleveringsvoorwaarden tegenkomt. Wat er precies mee bedoeld wordt, hangt af van wat de verhuurder heeft opgeschreven. Juridisch Loket gaat bij het verlaten van een huurwoning uit van schoon achterlaten en het dagelijks onderhoud hebben gedaan."),
+   ("Moet ik bij bezemschoon ook de keuken en badkamer schoonmaken?",
+    "Strikt genomen gaat bezemschoon vooral over een lege, aangeveegde woning. Toch is het verstandig keuken, sanitair en kastjes wel goed af te nemen. Juridisch Loket noemt schoon achterlaten als uitgangspunt, en een vette afzuigkap of kalk in de douche is een veelvoorkomend punt bij de eindinspectie."),
+   ("Mag de verhuurder schoonmaakkosten van mijn borg afhalen?",
+    "Een verhuurder mag redelijke herstelkosten vragen als je de woning niet goed oplevert, en kan die met je borg verrekenen. Was er een voorinspectie, dan moet de verhuurder wel duidelijk hebben gemaakt wat je nog moest doen en je de kans hebben gegeven om dat zelf te regelen."),
+   ("Wat als er niets over de oplevering in mijn huurcontract staat?",
+    "Dan geldt het algemene uitgangspunt: lever de woning leeg en schoon op, in de staat waarin je hem kreeg, met uitzondering van normale slijtage. Vraag bij de voorinspectie concreet na wat de verhuurder verwacht, dan weet je waar je aan toe bent."),
+ ],
+ "html": """
+<p class="lead">Bezemschoon opleveren betekent in de praktijk: de woning is helemaal leeg, er ligt geen grof vuil of afval meer en de vloeren zijn aangeveegd. Het is geen wettelijk begrip, dus wat een verhuurder precies mag vragen, hangt af van je huurcontract en de opleveringsvoorwaarden. Staat er niets specifieks, dan is het uitgangspunt volgens Juridisch Loket dat je de woning schoon achterlaat en het dagelijks onderhoud hebt gedaan.</p>
+
+<h2>Bezemschoon, schoon of opleveringsklaar: de verschillen</h2>
+<p>In huurcontracten en lijstjes van verhuurders kom je verschillende termen tegen. Ze worden niet overal op dezelfde manier gebruikt, maar grofweg is dit wat ermee bedoeld wordt:</p>
+<ul>
+<li><strong>Bezemschoon:</strong> leeg, vrij van spullen en afval, vloeren geveegd. Geen meubels, geen dozen in de berging, geen rommel in de tuin.</li>
+<li><strong>Schoon:</strong> leeg én schoongemaakt. Keuken ontvet, sanitair zonder kalk en aanslag, kastjes binnen en buiten afgenomen, ramen, kozijnen, deuren en vloeren gereinigd.</li>
+<li><strong>Volgens opleveringsrapport:</strong> schoon, plus de punten die de verhuurder bij de voorinspectie heeft genoteerd, zoals gaten dichten, een zelf gelegde vloer verwijderen of muren terugzetten naar een lichte kleur.</li>
+</ul>
+<p>Het woord bezemschoon klinkt soepeler dan het vaak is. Veel verhuurders bedoelen er in de praktijk een woning mee die netjes schoon is, ook als het contract het woord bezemschoon gebruikt. Bij twijfel loont het om het concreet na te vragen.</p>
+
+<h2>Wat mag een verhuurder van je vragen?</h2>
+<p>De basisregel is dat je de woning teruggeeft in de staat waarin je hem kreeg. Hoe die staat was, staat idealiter in een opnamestaat die je aan het begin van de huur hebt getekend. Daar gelden een paar belangrijke grenzen:</p>
+<ul>
+<li><strong>Normale slijtage hoef je niet te herstellen.</strong> Een keuken of badkamer die na jaren gebruik wat gesleten is, valt daaronder. Schade die je zelf hebt veroorzaakt niet.</li>
+<li><strong>Kleine veranderingen</strong> die makkelijk terug te draaien zijn, zoals een lamp of gordijnrails, mocht je zonder toestemming aanbrengen. Bij vertrek kan de verhuurder vragen ze weg te halen.</li>
+<li><strong>Grote veranderingen</strong> waarvoor je schriftelijke toestemming had, hoef je meestal niet terug te draaien. Zonder toestemming wel.</li>
+<li><strong>Geen opnamestaat?</strong> Heb je je huurcontract op of na 1 augustus 2003 getekend, dan mag je de woning volgens Juridisch Loket achterlaten zoals hij nu is, wel schoon en met het dagelijks onderhoud gedaan. Bij oudere contracten gaat de wet ervan uit dat de woning bij het begin in goede staat was.</li>
+</ul>
+<p>Schoonhouden en het dagelijks onderhoud zijn volgens de Rijksoverheid taken van de huurder. Een verhuurder mag dus verwachten dat de woning niet vervuild wordt achtergelaten, ook als in je contract alleen bezemschoon staat.</p>
+
+<h2>De voorinspectie: hier hoor je wat er echt verwacht wordt</h2>
+<p>Bij de voorinspectie, meestal twee weken of langer voor het einde van je huur, loopt de verhuurder met je door de woning. In het rapport staat wat je nog moet doen, en vaak ook wat het kost als je het niet zelf regelt. Dit is het moment om door te vragen:</p>
+<ol>
+<li>Wordt met bezemschoon alleen leeg en geveegd bedoeld, of ook schoongemaakt?</li>
+<li>Moeten vloerbedekking, gordijnen en lampen eruit, of mag iets blijven als de nieuwe huurder het overneemt? Leg zo'n afspraak altijd schriftelijk vast.</li>
+<li>Hoe zit het met de berging, zolder, tuin en eventuele schuur?</li>
+<li>Zijn er gaten, verkleuringen of andere punten die hersteld moeten worden?</li>
+</ol>
+<p>Bij de eindinspectie mag de verhuurder geen nieuwe herstelpunten meer opvoeren, behalve dingen die bij de voorinspectie niet te zien waren. Neem het rapport van de voorinspectie dus serieus en werk het punt voor punt af. In ons <a href="/post/huurwoning-opleveren-stappenplan/">stappenplan voor het opleveren van een huurwoning</a> lees je hoe je dat het handigst plant.</p>
+
+<h2>Wanneer mag de verhuurder kosten rekenen?</h2>
+<p>Lever je de woning niet goed op, dan mag de verhuurder redelijke herstelkosten in rekening brengen en die met je borg verrekenen. Was er een voorinspectie, dan kan dat volgens Juridisch Loket alleen als de verhuurder op tijd heeft aangegeven wat er moest gebeuren, jij de kans kreeg het zelf te doen, en bij de eindinspectie blijkt dat het niet gedaan is. Zonder voorinspectie betaal je niet meer dan wat het herstel had gekost als je het zelf had gedaan.</p>
+<p>Ben je het niet eens met een post op de eindafrekening? Vraag dan om een specificatie en kijk of het punt in het rapport van de voorinspectie stond. Juridisch Loket kan je verder helpen als je er samen niet uitkomt.</p>
+
+<h2>Praktische checklist voor een bezemschone oplevering</h2>
+<p>Ook als er echt alleen bezemschoon gevraagd wordt, voorkom je discussie met deze punten:</p>
+<ul>
+<li>alle spullen weg, ook uit berging, zolder, meterkast, kelder en tuin;</li>
+<li>spijkers, haken en pluggen eruit, tenzij anders afgesproken;</li>
+<li>keukenkastjes en koelkast leeg en uitgenomen;</li>
+<li>afval en grofvuil afgevoerd, niet bij de container of in de tuin achtergelaten;</li>
+<li>alle vloeren geveegd of gezogen, inclusief trap en hoeken;</li>
+<li>sleutels compleet, ook van berging en brievenbus.</li>
+</ul>
+<p>Wil je veilig zitten, neem dan ook keuken, badkamer en toilet goed onder handen. Dat is waar bij een eindinspectie het vaakst iets wordt opgemerkt. Heb je zelf de muren een kleur gegeven, lees dan ook ons artikel over <a href="/post/muren-schilderen-huurwoning-terugzetten-bij-vertrek/">muren schilderen in een huurwoning</a>.</p>
+
+<h2>Zelf doen of laten doen?</h2>
+<p>Een kleine woning die je netjes hebt bewoond, kun je prima zelf bezemschoon of schoon opleveren. Reken op een dag voor het leeghalen en afvoeren en een dag voor het schoonmaken. Uitbesteden ligt meer voor de hand als je al in een andere woning zit, als de oplevering samenvalt met je verhuizing, als het om de woning van een ouder gaat of als er nog veel spullen staan. Dan is een <a href="/woningontruiming-groningen/">woningontruiming</a> met aansluitend schoonmaak vaak sneller dan zelf op en neer rijden naar de milieustraat.</p>
+
+<h2>Hulp bij het opleveren</h2>
+<p>JSTN Multidiensten helpt in Groningen, Friesland en Drenthe met het <a href="/woning-opleveren-groningen/">opleveren van huurwoningen</a>: leeghalen, schoonmaken en waar nodig schilderwerk, afgestemd op het rapport van je verhuurder. Je hebt één aanspreekpunt, een vaste prijs is mogelijk en bruikbare spullen krijgen waar mogelijk een tweede leven. Via de <a href="/contact/">contactpagina</a> krijg je binnen 12 uur een reactie.</p>
+"""
+},
+{
  "slug": "dieptereiniging-of-gewone-schoonmaak-verschil",
  "title": "Dieptereiniging of gewone schoonmaak: wat is het verschil?",
  "seo_title": "Dieptereiniging of gewone schoonmaak? | JSTN",
