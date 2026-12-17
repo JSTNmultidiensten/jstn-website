@@ -3,6 +3,77 @@
 
 POSTS = [
 {
+ "slug": "linoleum-marmoleum-reinigen-scholen-zorglocaties",
+ "title": "Linoleum of marmoleum reinigen en beschermen in scholen en zorglocaties",
+ "seo_title": "Linoleum en marmoleum vloer reinigen | JSTN",
+ "desc": "Linoleum of marmoleum reinigen in een school of zorglocatie: welk middel, welke pad, hoeveel water en wat je beter niet doet. Praktisch onderhoudsadvies.",
+ "date": "2026-12-17", "modified": "2026-12-17", "date_nl": "17 december 2026",
+ "cat": "Vloerreiniging", "icon": "floor",
+ "note": "Dit artikel is met AI-ondersteuning geschreven.",
+ "sources": [
+   ("Forbo Flooring — Reinigings- en onderhoudsinstructies Marmoleum", "https://forbo.blob.core.windows.net/forbodocuments/29421/CM%20instruction_Marmoleum_NED.pdf"),
+   ("Forbo Flooring — Onderhoudsadvies Marmoleum Topshield Pro (2023)", "https://forbo.blob.core.windows.net/forbodocuments/15680305-3b33-4e95-8697-df4ee34595c3/Onderhoudsadvies%20-%20Marmoleum%20Topshield%20Pro%20-%20BE%20-%20NL%20-%202023.pdf"),
+ ],
+ "faq": [
+   ("Wat is het verschil tussen linoleum en marmoleum?",
+    "Marmoleum is de merknaam van de linoleumvloeren van Forbo. Het materiaal is hetzelfde: een natuurlijke vloer op basis van onder meer lijnolie. Moderne marmoleumvloeren hebben een fabrieksfinish, zoals Topshield, die het dagelijks onderhoud makkelijker maakt."),
+   ("Mag ik allesreiniger of groene zeep gebruiken op linoleum?",
+    "Liever niet zonder het etiket te controleren. Linoleum is gevoelig voor middelen met een hoge pH. Forbo adviseert een neutraal reinigingsmiddel, in het onderhoudsadvies voor Topshield Pro met een pH van 7 tot 8. Sterk alkalische middelen, bleek en schurende producten kunnen verkleuring of schade geven."),
+   ("Moet een marmoleumvloer gestript en opnieuw gecoat worden?",
+    "Bij marmoleum met een Topshield-fabrieksfinish niet: volgens Forbo is polijsten of coaten niet nodig en mag die finish niet verwijderd worden. Glansverschillen en lichte krassen worden bij het periodiek onderhoud machinaal met een rode pad bijgewerkt. Bij oudere linoleumvloeren met een aangebrachte polymeerlaag kan dat anders liggen; laat dat eerst beoordelen."),
+   ("Kan ik linoleum in een klaslokaal zelf onderhouden?",
+    "Het dagelijkse werk wel: stofwissen of zuigen en vochtig nadweilen met een neutraal middel. Voor periodiek onderhoud met een schrob-zuigmachine of eenschijfsmachine is het handig om een vloerspecialist in te schakelen, zeker bij grotere oppervlakken."),
+ ],
+ "html": """
+<p class="lead">Linoleum en marmoleum houd je het best schoon met weinig water en een neutraal reinigingsmiddel. Dagelijks stofwissen of zuigen, vlekken vochtig wegnemen en periodiek machinaal reinigen met een rode pad is genoeg. Wat je moet vermijden: middelen met een hoge pH, bleek, schuurmiddelen, harde pads en een kletsnatte vloer. Daarmee beschadig je de natuurlijke vloer en de beschermlaag.</p>
+
+<h2>Waarom linoleum een eigen aanpak vraagt</h2>
+<p>Linoleum is een natuurlijk materiaal, gemaakt op basis van onder meer lijnolie. Marmoleum is de merknaam waaronder Forbo zijn linoleum verkoopt. Je ziet het veel in scholen, kinderopvang, zorglocaties en kantoren, omdat het slijtvast is en er rustig uitziet.</p>
+<p>Juist omdat het een natuurproduct is, reageert linoleum anders op schoonmaakmiddelen dan bijvoorbeeld PVC of tegels. Forbo schrijft in zijn onderhoudsadvies dat chemicaliën en vloerreinigers met een te hoge pH-waarde schade of verkleuring kunnen veroorzaken. Veel standaard allesreinigers en ontvetters zijn alkalisch. Daar gaat het in de praktijk het vaakst mis: een schoonmaakploeg gebruikt hetzelfde middel als op de tegels in het sanitair, en na een paar maanden ziet de vloer er dof en vlekkerig uit.</p>
+
+<h2>Dagelijks onderhoud: weinig water, neutraal middel</h2>
+<p>Het dagelijkse werk is eenvoudig en kan prima door de eigen schoonmaakdienst of huishoudelijke medewerkers gedaan worden:</p>
+<ul>
+<li><strong>Los vuil eerst weg.</strong> Stofwissen, vegen of zuigen. Zand en gruis werken als schuurpapier onder schoenzolen en stoelpoten.</li>
+<li><strong>Vochtig, niet nat.</strong> Gebruik een goed uitgewrongen mop of dweil. Plassen water laten staan is voor linoleum geen goed idee.</li>
+<li><strong>Neutraal middel.</strong> Kies een reinigingsmiddel dat uitdrukkelijk pH-neutraal is. Forbo noemt in het advies voor Topshield Pro een pH van 7 tot 8. Doseer volgens het etiket: te veel middel laat een film achter die juist vuil vasthoudt.</li>
+<li><strong>Vlekken direct.</strong> Koffie, sap, eten of vet neem je weg met een neutraal middel in lauw water. Kauwgom laat je eerst hard worden met ijs of koudespray en schraap je daarna los.</li>
+</ul>
+
+<h2>Periodiek onderhoud: machine met de juiste pad</h2>
+<p>In gangen, klaslokalen en gemeenschappelijke ruimtes is dagelijks dweilen op den duur niet genoeg. Dan komt de machine erbij. Het verschil tussen dweilen en machinaal reinigen lees je in ons artikel <a href="/post/schrobmachine-of-dweilen-verschil/">schrobmachine of dweilen</a>; voor linoleum gelden een paar extra aandachtspunten:</p>
+<ul>
+<li><strong>Rode pad.</strong> Forbo adviseert voor spray- en periodiek onderhoud een rode pad. Bruine en zwarte pads, en andere sterk schurende pads zoals diamantpads, horen niet op marmoleum. Let op: kleurcodes verschillen per padfabrikant, dus kijk naar de omschrijving.</li>
+<li><strong>Schrob-zuigmachine of eenschijfsmachine.</strong> Voor grotere oppervlakken werkt een schrob-zuigmachine met een neutraal middel goed: het vuile water wordt direct opgezogen, zodat er weinig vocht op de vloer blijft staan. Een eenschijfsmachine met sprayreiniger werkt glansverschillen en zwarte strepen weg.</li>
+<li><strong>Naspoelen en laten drogen.</strong> Resten van reinigingsmiddel zijn een veelvoorkomende oorzaak van een doffe, plakkerige vloer.</li>
+</ul>
+<p>Hoe vaak dat nodig is, hangt af van het gebruik. Een drukke entree vraagt meer dan een stilteruimte. In <a href="/post/hoe-vaak-school-of-kantoorvloer-laten-reinigen/">hoe vaak moet je een school- of kantoorvloer laten reinigen</a> staat een praktische indeling.</p>
+
+<h2>Strippen en coaten: meestal niet nodig</h2>
+<p>Bij oudere linoleumvloeren was het gebruikelijk om ze in de was te zetten of een polymeerlaag aan te brengen, die je af en toe moest strippen en vernieuwen. Moderne marmoleumvloeren hebben een fabrieksfinish, zoals Topshield. Volgens Forbo is polijsten dan niet nodig en mag die finish juist niet verwijderd worden. Agressief strippen kan bij zo'n vloer dus meer kwaad dan goed doen.</p>
+<p>Weet je niet wat voor vloer er ligt of welke laag erop zit? Laat het dan eerst beoordelen voordat er met strippers of harde pads gewerkt wordt. Een proefvlak in een hoek is een kleine moeite.</p>
+
+<h2>Beschermen: vuil buiten houden en krassen voorkomen</h2>
+<p>Het meeste onderhoud voorkom je bij de deur. Forbo geeft aan dat tot 80 procent van het vuil via schoenen binnenkomt en adviseert een ruime schoonloopmat bij de ingang, idealiter zo'n zes meter lang. Dat is in een school niet overal haalbaar, maar elke extra meter mat scheelt op de vloer erachter.</p>
+<ul>
+<li>Zet viltjes of zachte doppen onder stoelen en tafels. In klaslokalen met veel schuivende stoelen maakt dat veel verschil.</li>
+<li>Gebruik zachte wielen onder bureaustoelen, rolstoelen en karren die geschikt zijn voor zachte vloeren.</li>
+<li>Plak geen tape direct op de vloer voor looplijnen of markeringen: lang contact kan de toplaag beschadigen.</li>
+<li>Dek de vloer af met een vlekvrije beschermfolie bij schilderwerk of een verbouwing.</li>
+</ul>
+
+<h2>Waar je in zorglocaties extra op let</h2>
+<p>In zorglocaties wordt vaak gedesinfecteerd. Kies dan middelen waarvan de leverancier aangeeft dat ze geschikt zijn voor linoleum, en spoel goed na. Gemorste desinfectiemiddelen of handalcohol laat je niet intrekken. Rond bedden, rollators en tilliften ontstaan sneller zwarte strepen; die zijn met een droge, schone pad meestal goed weg te poetsen.</p>
+<p>Komt er een appartement of kamer vrij, dan is dat een goed moment om de vloer meteen machinaal te reinigen, zodat de volgende bewoner een frisse vloer krijgt. Dat kan samen met de rest van de <a href="/zorgappartementen-opleveren/">oplevering van het zorgappartement</a>.</p>
+
+<h2>Plannen in scholen</h2>
+<p>Machinaal onderhoud in een school doe je het liefst als er niemand loopt, zodat de vloer kan drogen. Schoolvakanties zijn daar ideaal voor. Hoe je dat plant en wat je vooraf regelt, lees je in <a href="/post/vloeronderhoud-schoolvakantie-plannen/">vloeronderhoud in de schoolvakantie</a>.</p>
+
+<h2>Hulp bij linoleum en marmoleum</h2>
+<p>Het dagelijkse onderhoud kun je goed zelf doen als je het juiste middel en weinig water gebruikt. Wil je de vloer periodiek machinaal laten reinigen of is hij dof geworden? JSTN Multidiensten doet <a href="/vloerreiniging-groningen/">vloerreiniging</a> voor scholen, zorglocaties en andere <a href="/zakelijk/">zakelijke klanten</a> in Groningen, Friesland en Drenthe, ook in schoolvakanties. Je hebt één aanspreekpunt en krijgt binnen 12 uur een reactie via de <a href="/contact/">contactpagina</a>.</p>
+"""
+},
+{
  "slug": "bezemschoon-opleveren-wat-betekent-het",
  "title": "Bezemschoon opleveren: wat betekent het precies en wat mag een verhuurder vragen?",
  "seo_title": "Bezemschoon opleveren: wat betekent het? | JSTN",
