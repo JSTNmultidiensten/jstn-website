@@ -3,6 +3,90 @@
 
 POSTS = [
 {
+ "slug": "zelf-woning-ontruimen-of-laten-doen",
+ "title": "Zelf een woning ontruimen of laten doen: een eerlijke vergelijking",
+ "seo_title": "Zelf een woning ontruimen of laten doen? | JSTN",
+ "desc": "Zelf een woning ontruimen of een bedrijf inschakelen? Een eerlijke vergelijking van tijd, mankracht en afvoer, en wanneer zelf doen prima werkt.",
+ "date": "2026-12-21", "modified": "2026-12-21", "date_nl": "21 december 2026",
+ "cat": "Ontruimen", "icon": "box",
+ "note": "Dit artikel is met AI-ondersteuning geschreven.",
+ "sources": [
+   ("Rijksoverheid: Waar kan ik oude en gebruikte huishoudelijke apparaten inleveren?", "https://www.rijksoverheid.nl/vraag-en-antwoord/afval/waar-kan-ik-oude-en-gebruikte-huishoudelijke-apparaten-inleveren"),
+   ("Gemeente Groningen: Haal alles uit je afval (afval scheiden)", "https://gemeente.groningen.nl/file/haal-alles-uit-je-afval-afval-scheiden"),
+ ],
+ "faq": [
+   ("Kan ik een woning helemaal zelf ontruimen?",
+    "Ja, dat kan prima als de woning niet te vol is, je genoeg helpers en vervoer hebt en er geen harde deadline is. Reken wel op meer tijd dan je denkt: het sorteren, het wegbrengen van spullen en het schoonmaken na afloop kosten samen vaak meerdere dagen."),
+   ("Kan ik een deel zelf doen en de rest laten ontruimen?",
+    "Ja. Veel mensen halen eerst zelf de persoonlijke spullen, papieren en dingen met emotionele waarde eruit, en laten daarna de rest ontruimen en de woning schoon opleveren. Spreek dan vooraf duidelijk af wat er al weg is en wat er nog moet gebeuren."),
+   ("Waar laat ik grofvuil en oude apparaten als ik zelf ontruim?",
+    "Grofvuil kun je meestal naar de milieustraat of het afvalbrengstation van je gemeente brengen, of laten ophalen. Bekijk op de website van je gemeente welke regels daar gelden. Oude elektrische apparaten kun je volgens de Rijksoverheid inleveren bij de milieustraat, of bij een winkel als je een vergelijkbaar nieuw apparaat koopt."),
+   ("Wanneer is het verstandig om een ontruiming uit te besteden?",
+    "Vooral als er een vaste opleverdatum is, de woning vol staat, er zware meubels of een zolder en schuur bij horen, of als je zelf weinig tijd of hulp hebt. Ook als je ver weg woont of het emotioneel zwaar vindt, kan het fijn zijn dat iemand anders het werk overneemt."),
+ ],
+ "html": """
+<p class="lead">Zelf een woning ontruimen kan prima als de woning niet te vol is, je een paar sterke helpers en een bus hebt en je niet vastzit aan een korte deadline. Laat je het doen, dan koop je vooral tijd, mankracht en zekerheid over de oplevering. Voor veel mensen werkt een combinatie het best: zelf de persoonlijke spullen eruit halen en de rest laten ontruimen. Hieronder zetten we de verschillen eerlijk naast elkaar.</p>
+
+<h2>Wat komt er eigenlijk kijken bij een ontruiming?</h2>
+<p>Een ontruiming is meer dan spullen naar buiten dragen. Het werk bestaat grofweg uit vier onderdelen, en die worden vaak onderschat:</p>
+<ul>
+<li><strong>Uitzoeken:</strong> wat houd je, wat gaat naar familie, wat kan naar de kringloop of verkocht worden, en wat is afval. Dit kost vaak de meeste tijd.</li>
+<li><strong>Demonteren en sjouwen:</strong> kasten uit elkaar halen, bedden, wasmachines en banken naar beneden krijgen, zeker zwaar bij een bovenwoning of een smal trappenhuis.</li>
+<li><strong>Afvoeren:</strong> ritten naar de kringloop, de milieustraat en eventueel een opkoper, met de juiste scheiding van hout, metaal, apparaten en restafval.</li>
+<li><strong>Leeg en schoon opleveren:</strong> vloerbedekking, gordijnen en lampen weghalen als dat nodig is, gaatjes en vuil aanpakken en de woning schoonmaken.</li>
+</ul>
+<p>Wie zelf ontruimt, doet al deze stappen zelf of met vrienden en familie. Bij uitbesteden neemt een bedrijf het sjouwen, afvoeren en vaak ook het schoonmaken over.</p>
+
+<h2>Wanneer zelf ontruimen een goede keuze is</h2>
+<p>Zelf doen is geen slechte keuze, en soms is het gewoon het handigst. Het werkt meestal goed als:</p>
+<ul>
+<li>de woning klein of al deels leeg is, bijvoorbeeld een appartement of studio;</li>
+<li>je twee of drie mensen hebt die een paar dagen kunnen helpen;</li>
+<li>je beschikt over een bus of aanhanger, of een bus kunt huren;</li>
+<li>er ruim tijd is tot de woning leeg moet zijn;</li>
+<li>de woning op de begane grond ligt of er een lift is;</li>
+<li>je het juist prettig vindt om rustig zelf door de spullen te gaan.</li>
+</ul>
+<p>Plan het dan in stappen: eerst uitzoeken, dan alles wat weg mag per bestemming bij elkaar zetten, en pas daarna gaan rijden. Dat scheelt ritten. Kijk voor grofvuil op de website van je gemeente of je het zelf naar de milieustraat brengt of laat ophalen, want de regels verschillen per gemeente. Oude elektrische apparaten horen niet bij het restafval; die lever je in bij de milieustraat of bij een winkel als je een vergelijkbaar nieuw apparaat koopt.</p>
+
+<h2>Waar zelf doen vaak vastloopt</h2>
+<p>De meeste problemen ontstaan niet bij het begin, maar halverwege. Een paar dingen die we vaak horen:</p>
+<ul>
+<li><strong>Het duurt langer dan gepland.</strong> Een volle eengezinswoning met zolder en schuur is zelden in één weekend leeg, zeker niet als je ook moet uitzoeken.</li>
+<li><strong>De laatste tien procent.</strong> Als de grote meubels weg zijn, blijft er een verrassend grote berg losse spullen, kapotte dingen en kleine rommel over waar niemand meer zin in heeft.</li>
+<li><strong>De kringloop neemt niet alles mee.</strong> Spullen die geweigerd worden, moet je alsnog zelf afvoeren. Meer daarover lees je in ons artikel over <a href="/post/wat-gebeurt-er-met-de-spullen-bij-een-ontruiming/">wat er met de spullen bij een ontruiming gebeurt</a>.</li>
+<li><strong>Schoonmaken na afloop.</strong> Na dagen sjouwen is er weinig energie over voor een grondige schoonmaak, terwijl een verhuurder of zorginstelling de woning wel netjes terug verwacht.</li>
+<li><strong>Fysieke belasting.</strong> Zware meubels via de trap brengen is zwaar werk en niet zonder risico voor rug en trappenhuis.</li>
+</ul>
+
+<h2>Wanneer laten ontruimen beter past</h2>
+<p>Uitbesteden is vooral zinvol als tijd, mankracht of afstand een rol speelt. Denk aan:</p>
+<ul>
+<li>een vaste opleverdatum bij een huurwoning, bijvoorbeeld na een overlijden of een verhuizing naar een verpleeghuis;</li>
+<li>een volle woning, met zolder, schuur of berging erbij;</li>
+<li>familie die ver weg woont of weinig vrije dagen heeft;</li>
+<li>een situatie die emotioneel zwaar is, waarin je liever niet zelf alles hoeft te doen.</li>
+</ul>
+<p>Een voordeel is ook dat je één aanspreekpunt hebt voor ontruimen en opleveren. Moet de woning daarna terug naar de verhuurder, dan kan het schoon <a href="/woning-opleveren-groningen/">opleveren van de huurwoning</a> direct aansluiten op de ontruiming, zonder dat je zelf nog een schoonmaakdag moet plannen. Bij een ontruiming na een overlijden helpt ons <a href="/post/woning-ontruimen-na-overlijden-stappenplan/">stappenplan voor nabestaanden</a> om de volgorde op een rij te zetten.</p>
+
+<h2>Een tussenweg: deels zelf, deels laten doen</h2>
+<p>Je hoeft niet te kiezen tussen alles of niets. Een veelgebruikte aanpak:</p>
+<ol>
+<li>Haal zelf papieren, foto's, sieraden, sleutels en spullen met emotionele waarde eruit.</li>
+<li>Laat familie op een vaste dag uitzoeken wat ze willen hebben en neem dat mee.</li>
+<li>Markeer duidelijk wat moet blijven staan, of zet het in één afgesloten kamer.</li>
+<li>Laat de rest ontruimen, afvoeren en de woning schoon opleveren.</li>
+</ol>
+<p>Zo houd je zelf grip op wat er met de persoonlijke spullen gebeurt, terwijl het zware werk uit handen wordt genomen.</p>
+
+<h2>Wat je vergelijkt als je een offerte aanvraagt</h2>
+<p>Overweeg je om het uit te besteden, kijk dan niet alleen naar het bedrag, maar ook naar wat er wel en niet inbegrepen is. Is het afvoeren van afval inbegrepen? Wordt de woning ook schoongemaakt en eventueel vloerbedekking verwijderd? Wat gebeurt er met bruikbare spullen? Is een vaste prijs mogelijk? Welke factoren de prijs bepalen, lees je in ons artikel over <a href="/post/wat-bepaalt-de-prijs-van-een-woningontruiming/">wat de prijs van een woningontruiming bepaalt</a>.</p>
+
+<h2>Hulp bij een ontruiming in Groningen, Friesland of Drenthe</h2>
+<p>Twijfel je of je het zelf kunt of liever uitbesteedt? JSTN Multidiensten denkt graag mee, ook als je maar een deel wilt laten doen. We ontruimen, voeren af en leveren de woning schoon op, met één aanspreekpunt en waar mogelijk een tweede leven voor bruikbare spullen. Op de pagina <a href="/woningontruiming-groningen/">woningontruiming in Groningen</a> lees je hoe we werken, en via <a href="/contact/">contact</a> kun je vrijblijvend je situatie voorleggen. Je krijgt binnen 12 uur een reactie.</p>
+""",
+},
+{
  "slug": "linoleum-marmoleum-reinigen-scholen-zorglocaties",
  "title": "Linoleum of marmoleum reinigen en beschermen in scholen en zorglocaties",
  "seo_title": "Linoleum en marmoleum vloer reinigen | JSTN",
