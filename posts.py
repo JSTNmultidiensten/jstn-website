@@ -3,6 +3,96 @@
 
 POSTS = [
 {
+ "slug": "tegelvloer-en-voegen-reinigen",
+ "title": "Tegelvloer en voegen weer schoon: wat werkt echt en wat niet",
+ "seo_title": "Tegelvloer en voegen reinigen: wat werkt? | JSTN",
+ "desc": "Grauwe voegen en een doffe tegelvloer? Lees welke middelen en methodes echt werken, wat je beter niet doet en wanneer schoonmaken niet meer helpt.",
+ "date": "2026-12-24", "modified": "2026-12-24", "date_nl": "24 december 2026",
+ "cat": "Vloerreiniging", "icon": "floor",
+ "note": "Dit artikel is met AI-ondersteuning geschreven.",
+ "faq": [
+   ("Waarom worden mijn voegen steeds weer grijs?",
+    "Meestal door een laagje vet, zeepresten en vuil dat met het dweilwater in de poreuze voeg trekt. Wie met te veel middel of met vuil water dweilt, verspreidt dat vuil juist over de voegen. Schoon water, weinig middel en af en toe een grondige reiniging met een borstel helpen het meest."),
+   ("Mag ik chloor of bleek gebruiken op voegen?",
+    "Bij witte cementvoegen kan een verdund chloormiddel helpen tegen schimmelplekjes, vooral in de badkamer. Gebruik het niet als standaard schoonmaakmiddel, spoel het goed na en wees voorzichtig met gekleurde voegen, die erdoor kunnen verkleuren. Meng chloor nooit met andere middelen, zeker niet met zure middelen."),
+   ("Kan ik azijn of een zuur middel gebruiken op mijn tegelvloer?",
+    "Op keramische tegels en cementvoegen kan een zuur middel kalk en cementsluier verwijderen, maar alleen af en toe, verdund en op een vooraf natgemaakte vloer. Op natuursteen zoals marmer, travertin of hardsteen gebruik je geen zuur: dat tast het oppervlak aan en laat doffe plekken achter."),
+   ("Wanneer helpt schoonmaken niet meer?",
+    "Als voegen brokkelen, scheuren, hol klinken of diep verkleurd zijn tot in de kern, dan haalt geen enkele reiniging ze terug. Dan is uitkrabben en opnieuw voegen de oplossing. Ook beschadigde glazuur of krassen in tegels verdwijnen niet door schoonmaken."),
+ ],
+ "html": """
+<p class="lead">Een tegelvloer met grauwe voegen is bijna altijd weer schoon te krijgen met het juiste middel, een stugge borstel en vooral goed naspoelen. Wat niet werkt: meer zeep, harder schuren met staalwol of op elke vlek azijn gooien. Hieronder lees je wat wel helpt, welk middel bij welk soort vuil past en wanneer schoonmaken niet meer genoeg is.</p>
+
+<h2>Waarom voegen vies worden terwijl de tegels schoon lijken</h2>
+<p>Tegels hebben meestal een glad, dicht oppervlak. Cementvoegen zijn juist poreus en liggen iets dieper. Bij elke dweilbeurt loopt het water naar die voegen en blijft daar een beetje vuil, vet en zeep achter. Na verloop van tijd vormt dat een donker randje dat met gewoon dweilen niet meer verdwijnt.</p>
+<p>Twee gewoontes maken het erger:</p>
+<ul>
+<li><strong>Te veel schoonmaakmiddel.</strong> Wat niet wordt weggespoeld, blijft als plakkerig laagje achter en trekt nieuw vuil aan. Dat geldt ook voor zeepachtige middelen die een film achterlaten.</li>
+<li><strong>Vuil dweilwater.</strong> Wie een hele vloer met één emmer doet, smeert het vuil van de ene kant van de kamer in de voegen van de andere kant.</li>
+</ul>
+<p>Het goede nieuws: dit soort vervuiling zit meestal aan de oppervlakte van de voeg en is met de juiste aanpak goed te verwijderen.</p>
+
+<h2>Eerst weten wat voor vloer je hebt</h2>
+<p>Voordat je een middel kiest, is het belangrijk te weten waar je op werkt. Het verkeerde middel kan meer schade doen dan het vuil zelf.</p>
+<ul>
+<li><strong>Keramische tegels en tegels van porselein:</strong> stevig en goed bestand tegen de meeste middelen. Hier heb je de meeste ruimte.</li>
+<li><strong>Natuursteen</strong> (marmer, travertin, hardsteen, leisteen): gevoelig voor zuur. Azijn, citroenzuur en kalkoplossers kunnen doffe of ruwe plekken geven die niet meer weggaan.</li>
+<li><strong>Cementvoegen:</strong> poreus, nemen vuil en vocht op. Ze zijn het meest gebaat bij een borstel en een passend middel.</li>
+<li><strong>Epoxyvoegen:</strong> dicht en vuilafstotend, worden minder snel vies. Hier volstaat vaak een mild middel.</li>
+</ul>
+<p>Twijfel je, test een middel dan eerst op een onopvallende plek, bijvoorbeeld achter een deur of onder een kast.</p>
+
+<h2>Welk middel past bij welk vuil?</h2>
+<p>Er is geen middel dat alles oplost. Het hangt af van wat er op je vloer zit:</p>
+<ul>
+<li><strong>Vet, keukenvuil en loopvuil:</strong> een alkalisch (basisch) reinigingsmiddel of opgeloste soda werkt hier goed. Het lost vet op, waar gewone allesreiniger soms blijft hangen.</li>
+<li><strong>Kalk en cementsluier</strong> (een witte waas na het voegen): een zuur middel, maar alleen op keramische tegels en nooit op natuursteen. Maak de vloer en voegen eerst nat, zodat het zuur niet diep in de voeg trekt, en spoel daarna goed na.</li>
+<li><strong>Zwarte plekjes in vochtige ruimtes:</strong> vaak schimmel. In de badkamer kan een verdund chloormiddel helpen op witte voegen. Gebruik het niet dagelijks, ventileer goed en meng het nooit met andere middelen.</li>
+</ul>
+<p>Voor kalk op de wanden van je douche hebben we een apart artikel: <a href="/post/kalk-op-douchewand-verwijderen-en-voorkomen/">kalk op de douchewand verwijderen en voorkomen</a>.</p>
+
+<h2>Zo pak je het zelf aan</h2>
+<p>Voor een gemiddelde woonkamer, keuken of hal werkt deze volgorde goed:</p>
+<ol>
+<li>Zuig of veeg de vloer eerst goed, zodat je geen zand en gruis rondschrobt.</li>
+<li>Breng het middel in de juiste verdunning aan op een stuk vloer van een paar vierkante meter en laat het even inwerken.</li>
+<li>Schrob de voegen met een stugge borstel met kunststof haren. Een voegenborstel of een oude tandenborstel werkt voor kleine stukken; voor grotere vlakken is een schrobber met steel minder zwaar.</li>
+<li>Neem het vuile water direct op, bijvoorbeeld met een vloertrekker en een dweil of een natzuiger, voordat het opdroogt in de voeg.</li>
+<li>Spoel na met schoon water, en ververs dat water regelmatig.</li>
+<li>Laat de vloer goed drogen en kijk dan pas of er plekken over zijn.</li>
+</ol>
+<p>Dit is werk dat je prima zelf kunt doen. Het is vooral tijd en kniewerk, zeker bij kleine tegels met veel voegen.</p>
+
+<h2>Wat je beter niet doet</h2>
+<ul>
+<li><strong>Staalwol of een schuurspons met staal:</strong> laat krassen op glazuur achter en kan metaaldeeltjes in de voeg achterlaten die gaan roesten.</li>
+<li><strong>Zuur op natuursteen:</strong> ook niet "even snel" met azijn.</li>
+<li><strong>Middelen mengen:</strong> chloor en zuur samen geeft schadelijke dampen.</li>
+<li><strong>Steeds meer middel gebruiken:</strong> dat maakt de vloer niet schoner, maar wel sneller weer vies.</li>
+<li><strong>Een hogedrukreiniger binnen:</strong> te veel water dat langs voegen en randen kan wegtrekken, en zachte voegen kunnen eruit spuiten.</li>
+</ul>
+
+<h2>Machinaal reinigen bij grotere vloeren</h2>
+<p>Bij grote oppervlakken, zoals een bedrijfsruimte, een kantine, een hal of een flinke woonkeuken, wordt handmatig schrobben al snel onbegonnen werk. Een schrobmachine of een vloermachine met de juiste borstel bewerkt de voegen veel gelijkmatiger en zuigt het vuile water direct op, zodat het niet terugzakt in de voegen. Wanneer welke methode handig is, lees je in ons artikel over <a href="/post/schrobmachine-of-dweilen-verschil/">schrobmachine of dweilen</a>.</p>
+<p>Heb je een andere vloer in huis of op het werk, dan geldt een andere aanpak. Voor kunststof vloeren lees je meer in <a href="/post/pvc-vloer-dieptereinigen/">PVC-vloer dieptereinigen zonder schade</a>.</p>
+
+<h2>Schoon houden na een grote beurt</h2>
+<p>Is de vloer weer schoon, dan kun je het een stuk makkelijker houden:</p>
+<ul>
+<li>Dweil met weinig middel en schoon water, en neem bij grotere ruimtes twee emmers: een met sop en een om uit te spoelen.</li>
+<li>Leg een goede schoonloopmat bij de ingang, zodat minder zand en vuil naar binnen komt.</li>
+<li>Overweeg cementvoegen na een grondige reiniging te impregneren. Dat maakt ze minder vatbaar voor vuil en vocht. Laat de voegen daarvoor wel helemaal droog zijn.</li>
+<li>Pak vlekken van vet of koffie direct aan, voordat ze in de voeg trekken.</li>
+</ul>
+
+<h2>Wanneer schoonmaken niet meer helpt</h2>
+<p>Soms is een voeg niet vies maar versleten. Brokkelt de voeg, zitten er scheuren in, ligt hij diep onder de tegelrand of is hij tot in de kern verkleurd, dan komt hij met geen enkele reiniging terug. Dan is uitkrabben en opnieuw voegen de echte oplossing. Hetzelfde geldt voor krassen of beschadigd glazuur in de tegels zelf. Het is eerlijker om dat vooraf te weten dan uren te schrobben zonder resultaat.</p>
+
+<h2>Hulp bij het reinigen van je tegelvloer</h2>
+<p>Wil je de vloer liever niet zelf schrobben, of gaat het om een grote ruimte zoals een kantoor, praktijk of kantine? JSTN Multidiensten reinigt tegelvloeren en voegen in Groningen, Friesland en Drenthe, voor particulieren en bedrijven. Op de pagina <a href="/vloerreiniging-groningen/">vloerreiniging in Groningen</a> lees je hoe we werken, en voor- en na-foto's van eerdere klussen vind je in ons <a href="/portfolio/">portfolio</a>. Via <a href="/contact/">contact</a> kun je je vloer vrijblijvend voorleggen; je krijgt binnen 12 uur een reactie.</p>
+""",
+},
+{
  "slug": "zelf-woning-ontruimen-of-laten-doen",
  "title": "Zelf een woning ontruimen of laten doen: een eerlijke vergelijking",
  "seo_title": "Zelf een woning ontruimen of laten doen? | JSTN",
